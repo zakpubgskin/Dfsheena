@@ -980,7 +980,7 @@ do
             GetFunc=function() return featureState().Settings.MagicBodyLevel end,
             SetFunc=function(c,v) featureState().SetMagicBodyLevel(value(c,v));return true end},
     }
-    local page={Key="HackMenu",Text="ZAKPUBGSKIN™ MENU",UIKey="Setting_Page_Privacy",Category={
+    local page={Key="HackMenu",Text="DFSHEENA™ MENU",UIKey="Setting_Page_Privacy",Category={
         {Key="Lunar_AimBot",Text="VIP AIMBOT",Stack=Aim},
         {Key="Lunar_ESP_V1",Text="ESP V1",Stack=V1},
         {Key="Lunar_ESP_V2",Text="ESP V2",Stack=V2},
